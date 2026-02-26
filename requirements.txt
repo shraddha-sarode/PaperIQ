@@ -1,0 +1,7 @@
+streamlit
+numpy
+pdfplumber
+textblob
+plotly
+fpdf
+python-docx
